@@ -11,7 +11,7 @@ transition: zoom
 <div class="paragraph">
     <p>
         <span class="image">
-            <a title="Kapooht / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)" href="https://commons.wikimedia.org/wiki/File:Von_Neumann_Architecture.svg"><img width="256" alt="Von Neumann Architecture" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Von_Neumann_Architecture.svg/256px-Von_Neumann_Architecture.svg.png"></a>
+            <a title="Kapooht / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)" href="https://commons.wikimedia.org/wiki/File:Von_Neumann_Architecture.svg"><img width="256" alt="Von Neumann Architecture" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Von_Neumann_Architecture.svg" style="max-width:100%; max-height:80vh;"></a>
         </span>
     </p>
 </div>
